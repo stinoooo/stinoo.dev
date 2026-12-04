@@ -184,16 +184,27 @@
       "long": "Enter a GitHub username and get a recap of the year: contributions, streaks, languages and one of 28 developer personalities, drawn live in WebGL and set to a soundtrack. Every card can be shared as an image, and the whole story exports as an MP4 made in the browser.",
       "shots": [
         {
+          "film": "shots/year-in-code-recap.mp4",
+          "poster": "shots/year-in-code-recap.webp",
+          "duration": 27,
+          "name": "recap.mp4",
+          "alt": "A Year in Code recap playing: a hello, the number of contributions in the year, the busiest weekday, the longest streak and the languages"
+        },
+        {
           "file": "shots/year-in-code.webp",
-          "alt": "The Year in Code start page: a field for a GitHub username, a Generate my recap button and an example recap playing next to it"
+          "alt": "The Year in Code start page in a browser, with a field for a GitHub username and an example recap playing, and the final card of a recap on a phone"
         },
         {
           "file": "shots/year-in-code-2.webp",
-          "alt": "The page where artists offer a track for the soundtrack, with a preview of how their credit looks in a recap"
+          "alt": "A recap playing in a browser: the card with the number of contributions in the year, above the controls to pause, share a card or open the Studio"
         },
         {
           "file": "shots/year-in-code-3.webp",
-          "alt": "The sponsor page: four spots for one year, with a list of where a sponsor appears and where it never does"
+          "alt": "Three recap cards on phones: contributions in the year, the longest streak and the developer personality"
+        },
+        {
+          "file": "shots/year-in-code-4.webp",
+          "alt": "The Studio: the scenes of a recap on the left, a preview with a timeline in the middle and ten themes on the right"
         }
       ],
       "stack": [
