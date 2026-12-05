@@ -178,6 +178,50 @@
       }
     },
     {
+      "name": "Year in Code",
+      "tag": "Web · WebGL",
+      "desc": "Your GitHub year as a story you tap through, card by card, with music.",
+      "long": "Enter a GitHub username and get a recap of the year: contributions, streaks, languages and one of 28 developer personalities, drawn live in WebGL and set to a soundtrack. Every card can be shared as an image, and the whole story exports as an MP4 made in the browser.",
+      "shots": [
+        {
+          "film": "shots/year-in-code-recap.mp4",
+          "poster": "shots/year-in-code-recap.webp",
+          "duration": 27,
+          "name": "recap.mp4",
+          "alt": "A Year in Code recap playing: a hello, the number of contributions in the year, the busiest weekday, the longest streak and the languages"
+        },
+        {
+          "file": "shots/year-in-code.webp",
+          "alt": "The Year in Code start page in a browser, with a field for a GitHub username and an example recap playing, and the final card of a recap on a phone"
+        },
+        {
+          "file": "shots/year-in-code-2.webp",
+          "alt": "A recap playing in a browser: the card with the number of contributions in the year, above the controls to pause, share a card or open the Studio"
+        },
+        {
+          "file": "shots/year-in-code-3.webp",
+          "alt": "Three recap cards on phones: contributions in the year, the longest streak and the developer personality"
+        },
+        {
+          "file": "shots/year-in-code-4.webp",
+          "alt": "The Studio: the scenes of a recap on the left, a preview with a timeline in the middle and ten themes on the right"
+        }
+      ],
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "WebGL 2",
+        "Web Audio",
+        "Redis"
+      ],
+      "url": "https://yearincode.app",
+      "case": {
+        "problem": "A year of work on GitHub is a grid of green squares. I wanted it to feel like the recaps music apps make every December: a story about your own year that is fun to watch and easy to share, made only from real numbers.",
+        "built": "A Next.js app that reads a profile through the GitHub API and turns it into a story of cards. One renderer draws every frame in WebGL 2, so the story you tap through and the video you export are the same pictures. The video is encoded in the browser, sign-in with GitHub uses PKCE and asks for no access to code, and private repository names never reach a shared link.",
+        "result": "Live at yearincode.app since December 2026. A recap is ready a few seconds after you enter a username, with no account needed."
+      }
+    },
+    {
       "name": "Exit Only",
       "tag": "Game · Godot",
       "desc": "A 3D police chase through a rainy night city that changes every run.",
