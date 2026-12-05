@@ -723,10 +723,10 @@
   {
    "repo": "stinoooo",
    "path": "scripts/generate.mjs",
-   "sha": "4de6e69ec5b556fe074286ce99fbbc8d79add753",
+   "sha": "17cd7728692eaa2bb1128566872ad922140ed106",
    "lang": "js",
    "firstLine": 1,
-   "url": "https://github.com/stinoooo/stinoooo/blob/4de6e69ec5b556fe074286ce99fbbc8d79add753/scripts/generate.mjs",
+   "url": "https://github.com/stinoooo/stinoooo/blob/17cd7728692eaa2bb1128566872ad922140ed106/scripts/generate.mjs",
    "lines": [
     "// Draws the profile cards as SVG files, so the README needs no outside",
     "// widgets: a neofetch-style card with an ASCII portrait, and a heatmap of the",
